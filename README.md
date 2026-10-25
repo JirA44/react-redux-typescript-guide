@@ -1,3 +1,13 @@
+## Français
+
+Guide d’utilisation de TypeScript avec React et Redux, avec des exemples de typage d’état, d’actions et de composants. Exemple : consulter le modèle adapté avant d’ajouter un reducer typé.
+
+## English
+
+A guide to using TypeScript with React and Redux, with examples for typing state, actions, and components. Example: consult the relevant pattern before adding a typed reducer.
+
+---
+
 <div align="center">
 
 # React & Redux in TypeScript - Complete Guide
